@@ -4,117 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>Памятка ОПОРА</title>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=exEavzc_jk3kREkEtHuVFC5qFeZUrr7tgnyF1k3xPDh9aKMsy57EK8suoorMkN_P2RhvIOHaIaq6yq2wnqVUw4__4CFwBFb1U1kZYV4djOyKcQ3F29R3Wb1yST7gWbJGegjsDo-8XDa5v_xYuuhQFcHdNMkcLWaYGzphcU-rqAnuq0rbPRzCrduC9zyx33g9i4VUf87UoShZuL7iQVUvjxbNvfHifZQ1S8jCRxNsb4GF6kXbAZX8hpxHQ9Mf0aXPbJLTkLOQvhMgGTRQXx_eaZIxYuvEQpS7bgA7vGeYEDDp_tMj41c0i8z_fHXlnqZx" charset="UTF-8"></script><script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 :root{
-  --bg:var(--tg-theme-bg-color,#ffffff);
-  --tx:var(--tg-theme-text-color,#111827);
-  --hint:var(--tg-theme-hint-color,#6b7280);
-  --ac:var(--tg-theme-button-color,#1d4ed8);
-  --act:var(--tg-theme-button-text-color,#ffffff);
-  --sec:var(--tg-theme-secondary-bg-color,#f1f3f8);
-  --line:rgba(128,128,128,.22);
-  --ok:#15803d;
-  --ok-bg:rgba(21,128,61,.13);
-  --paper-bg:#fafbfe;
-  --paper-grid:#e6eaf3;
+  --bg:#F4EFE6;
+  --surf:#FFFDF8;
+  --tx:#111111;
+  --hint:#57534E;
+  --red:#D92B2B;
+  --blue:#1B4FD8;
+  --yellow:#F2B705;
+  --green:#15803D;
+  --ac:#1B4FD8;
+  --act:#FFFFFF;
+  --line:#111111;
+  --soft:rgba(17,17,17,.12);
+  --shadow:3px 3px 0 #111111;
+  --shadow-sm:2px 2px 0 #111111;
+  --paper-bg:#FFFDF8;
+  --paper-grid:rgba(27,79,216,.11);
+  --ok-bg:#DCFCE7;
 }
 html.dark{
-  --line:rgba(255,255,255,.14);
-  --ok:#4ade80;
+  --bg:#161614;
+  --surf:#20201D;
+  --tx:#F4EFE6;
+  --hint:#A8A29E;
+  --red:#EF4444;
+  --blue:#3B82F6;
+  --yellow:#F59E0B;
+  --green:#4ADE80;
+  --ac:#3B82F6;
+  --act:#111111;
+  --line:#E7E2D8;
+  --soft:rgba(244,239,230,.16);
+  --shadow:3px 3px 0 #000000;
+  --shadow-sm:2px 2px 0 #000000;
+  --paper-bg:#EFEAE0;
+  --paper-grid:rgba(27,79,216,.14);
   --ok-bg:rgba(74,222,128,.16);
-  --paper-bg:#e7ecf4;
-  --paper-grid:#d4dce8;
 }
 @media (prefers-color-scheme:dark){
   html:not(.light){
-    --line:rgba(255,255,255,.14);
-    --ok:#4ade80;
+    --bg:#161614;
+    --surf:#20201D;
+    --tx:#F4EFE6;
+    --hint:#A8A29E;
+    --red:#EF4444;
+    --blue:#3B82F6;
+    --yellow:#F59E0B;
+    --green:#4ADE80;
+    --ac:#3B82F6;
+    --act:#111111;
+    --line:#E7E2D8;
+    --soft:rgba(244,239,230,.16);
+    --shadow:3px 3px 0 #000000;
+    --shadow-sm:2px 2px 0 #000000;
+    --paper-bg:#EFEAE0;
+    --paper-grid:rgba(27,79,216,.14);
     --ok-bg:rgba(74,222,128,.16);
-    --paper-bg:#e7ecf4;
-    --paper-grid:#d4dce8;
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15.5px/1.45 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 body.lock{overflow:hidden}
-#top{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 14px 8px;border-bottom:1px solid transparent;transition:border-color .15s}
+/* Bauhaus top accent bar */
+.b-bar{height:5px;display:flex;position:sticky;top:0;z-index:10}
+.b-bar i{display:block;height:100%}
+.b-bar i:nth-child(1){flex:2;background:var(--red)}
+.b-bar i:nth-child(2){flex:3;background:var(--blue)}
+.b-bar i:nth-child(3){flex:1.5;background:var(--yellow)}
+
+#top{position:sticky;top:5px;z-index:8;background:var(--bg);padding:10px 14px 8px;border-bottom:2px solid transparent;transition:border-color .15s}
 #top.scrolled{border-bottom-color:var(--line)}
 .search-wrap{position:relative}
-#q{width:100%;border:0;border-radius:12px;background:var(--sec);color:var(--tx);padding:11px 36px 11px 14px;font:inherit;outline:none}
+#q{width:100%;border:2px solid var(--line);border-radius:4px;background:var(--surf);color:var(--tx);padding:10px 36px 10px 12px;font:inherit;outline:none;box-shadow:var(--shadow-sm)}
+#q:focus{border-color:var(--blue)}
 #q::placeholder{color:var(--hint)}
-#q-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--hint);width:28px;height:28px;border-radius:50%;display:none;place-items:center;cursor:pointer;font-size:18px;line-height:1}
+#q-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--tx);width:28px;height:28px;display:none;place-items:center;cursor:pointer;font-size:20px;font-weight:700}
 #q-clear.show{display:grid}
-main{padding:2px 14px 98px;max-width:720px;margin:0 auto}
-h1{font:600 23px/1.22 Georgia,serif;margin:10px 0 6px}
-h2{font:600 17px/1.25 Georgia,serif;margin:20px 0 8px}
-.sub{color:var(--hint);font-size:14px}
-.card,details{background:var(--sec);border-radius:14px;margin:10px 0}
+
+main{padding:6px 14px 102px;max-width:720px;margin:0 auto}
+h1{font:800 23px/1.15 "Inter",-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.02em;text-transform:uppercase;margin:10px 0 6px}
+h2{font:800 15px/1.2 "Inter",-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:20px 0 8px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";display:inline-block;width:10px;height:10px;background:var(--red);border:1.5px solid var(--line)}
+.sub{color:var(--hint);font-size:13.5px}
+
+.card,details{background:var(--surf);border:2px solid var(--line);border-radius:4px;margin:10px 0;box-shadow:var(--shadow)}
 .card{padding:14px}
-details .in{padding:0 14px 14px}
-summary{display:flex;gap:12px;align-items:center;padding:12px 14px;cursor:pointer;list-style:none;font-weight:600}
+details .in{padding:0 14px 14px;border-top:1.5px dashed var(--soft)}
+summary{display:flex;gap:12px;align-items:center;padding:12px 14px;cursor:pointer;list-style:none;font-weight:700}
 summary::-webkit-details-marker{display:none}
-.badge{flex:none;min-width:34px;height:34px;padding:0 6px;border-radius:10px;background:var(--ac);color:var(--act);font:600 16px Georgia,serif;display:grid;place-items:center}
-.badge.ok{background:var(--ok);color:#fff}
-.paper{background-color:var(--paper-bg);background-image:linear-gradient(var(--paper-grid) 1px,transparent 1px),linear-gradient(90deg,var(--paper-grid) 1px,transparent 1px);background-size:24px 24px;border-radius:12px;border:1px solid var(--line);overflow:hidden;margin:10px 0}
+
+.badge{flex:none;min-width:34px;height:34px;padding:0 6px;border-radius:2px;border:2px solid var(--line);background:var(--blue);color:#fff;font:800 15px/1 "Inter",sans-serif;display:grid;place-items:center}
+.badge.red{background:var(--red);color:#fff}
+.badge.yel{background:var(--yellow);color:#111}
+.badge.ok{background:var(--green);color:#fff}
+
+.paper{position:relative;background-color:var(--paper-bg);background-image:linear-gradient(var(--paper-grid) 1px,transparent 1px),linear-gradient(90deg,var(--paper-grid) 1px,transparent 1px);background-size:22px 22px;border-radius:4px;border:2px solid var(--line);overflow:hidden;margin:10px 0;box-shadow:var(--shadow-sm)}
 .paper svg{display:block;width:100%;height:auto}
+
+/* X-Ray & Step-by-step SVG animations */
+.paper.xray-base polygon,
+.paper.xray-base polyline,
+.paper.xray-base line[stroke-dasharray],
+.paper.xray-base circle[stroke-dasharray],
+.paper.xray-base line[stroke*="185,28,28"],
+.paper.xray-base line[stroke*="21,128,61"],
+.paper.xray-base line[stroke*="29,78,216"]{opacity:0!important;transition:opacity .25s ease}
+.paper polygon,.paper polyline,.paper line,.paper circle{transition:opacity .3s ease}
+
+/* Task step reveal on SVG */
+.paper.step-0 polygon,.paper.step-0 polyline,.paper.step-0 line[stroke-dasharray],.paper.step-0 circle[stroke-dasharray],.paper.step-0 line[stroke*="185,28,28"],.paper.step-0 line[stroke*="21,128,61"]{opacity:0}
+.paper.step-1 polygon,.paper.step-1 polyline,.paper.step-1 line[stroke-dasharray],.paper.step-1 circle[stroke-dasharray],.paper.step-1 line[stroke*="185,28,28"],.paper.step-1 line[stroke*="21,128,61"]{opacity:0}
+.paper.step-2 polygon{opacity:0}
+.paper.step-2 line[stroke-dasharray],.paper.step-2 circle[stroke-dasharray],.paper.step-2 line[stroke*="185,28,28"],.paper.step-2 line[stroke*="21,128,61"]{opacity:1;animation:drawIn .55s ease}
+@keyframes drawIn{from{opacity:0;stroke-dashoffset:80}to{opacity:1;stroke-dashoffset:0}}
+
+.xray-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:-4px;margin-bottom:10px}
+.xray-btn{border:2px solid var(--line);background:var(--surf);color:var(--tx);border-radius:3px;padding:6px 10px;font:700 12.5px/1 "Inter",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;box-shadow:var(--shadow-sm)}
+.xray-btn.on{background:var(--yellow);color:#111}
+
+/* Interactive GeoGebra-like Bauhaus Lab */
+.lab{background:var(--surf);border:2px solid var(--line);border-radius:4px;padding:12px 14px;margin:12px 0;box-shadow:var(--shadow)}
+.lab-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.lab-title{font:800 13px/1.2 "Inter",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.lab-pill{font:800 11.5px/1 "Inter",sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:2px;background:var(--yellow);color:#111}
+.lab-pill.warn{background:var(--red);color:#fff}
+.lab-pill.ok{background:var(--green);color:#fff}
+.lab input[type=range]{width:100%;accent-color:var(--red);height:6px;cursor:pointer;margin:8px 0}
+.lab-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.stat{background:var(--bg);border:1.5px solid var(--line);border-radius:3px;padding:7px 9px}
+.stat small{display:block;font-size:11px;color:var(--hint);text-transform:uppercase;font-weight:700}
+.stat b{font-size:15px}
+
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{background:var(--sec);border-radius:14px;overflow:hidden;border:0;text-align:left;color:inherit;font:inherit;padding:0;cursor:pointer}
-.tile .paper{margin:0;border-radius:0;border:0}
-.cap{padding:8px 10px 10px;font-size:14px;line-height:1.3}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 0;scrollbar-width:none}
+.tile{background:var(--surf);border:2px solid var(--line);border-radius:4px;overflow:hidden;text-align:left;color:inherit;font:inherit;padding:0;cursor:pointer;box-shadow:var(--shadow-sm);transition:transform .1s}
+.tile:active{transform:translate(1px,1px)}
+.tile .paper{margin:0;border-radius:0;border:0;border-bottom:2px solid var(--line);box-shadow:none}
+.cap{padding:8px 10px 10px;font-size:13.5px;line-height:1.3}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 8px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip,.num{flex:none;border:1px solid var(--line);background:none;color:var(--tx);border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;cursor:pointer;transition:background .12s,border-color .12s}
-.chip.on{background:var(--ac);color:var(--act);border-color:transparent}
+.chip,.num{flex:none;border:2px solid var(--line);background:var(--surf);color:var(--tx);border-radius:3px;padding:6px 11px;font:700 13px/1.1 "Inter",sans-serif;cursor:pointer;box-shadow:var(--shadow-sm)}
+.chip.on{background:var(--blue);color:#fff}
 .nums{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.num{position:relative;min-width:42px;padding:6px 8px;border-radius:10px;font-weight:500}
-.num.done{background:var(--ok-bg);border-color:var(--ok);color:var(--ok);font-weight:600}
-.num.has-full::after{content:"";position:absolute;top:4px;right:4px;width:5px;height:5px;border-radius:50%;background:var(--ac)}
-.num.done.has-full::after{background:var(--ok)}
-.btn{background:var(--ac);color:var(--act);border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:600;cursor:pointer}
-.btn.ghost{background:var(--sec);color:var(--tx)}
-.btn.ok{background:var(--ok-bg);color:var(--ok);border:1px solid var(--ok)}
-.btn.sm{padding:8px 12px;font-size:14px;border-radius:10px}
+.num{position:relative;min-width:42px;padding:7px 8px;text-align:center}
+.num.done{background:var(--ok-bg);border-color:var(--green);color:var(--green)}
+.num.has-full::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;background:var(--red);border:1px solid var(--line)}
+
+.btn{background:var(--blue);color:#fff;border:2px solid var(--line);border-radius:4px;padding:11px 14px;font:700 14.5px/1.1 "Inter",sans-serif;cursor:pointer;box-shadow:var(--shadow-sm);transition:transform .08s}
+.btn:active{transform:translate(1px,1px)}
+.btn.ghost{background:var(--surf);color:var(--tx)}
+.btn.yel{background:var(--yellow);color:#111}
+.btn.ok{background:var(--green);color:#fff}
+.btn.sm{padding:8px 11px;font-size:13px}
 .row{display:flex;gap:10px;margin:14px 0}.row .btn{flex:1}
-.row-btn{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--sec);color:inherit;border:0;border-radius:14px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer}
-.blk{margin:14px 0}.blk>b{display:block;font-size:13px;color:var(--hint);margin-bottom:3px;font-weight:600}
+.row-btn{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--surf);color:inherit;border:2px solid var(--line);border-radius:4px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer;box-shadow:var(--shadow-sm)}
+
+.blk{margin:13px 0}.blk>b{display:block;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--hint);margin-bottom:3px;font-weight:800}
 .pre{white-space:pre-line}
-.find{display:flex;gap:10px}.find input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--tx);border-radius:12px;padding:10px 12px;font:inherit;outline:none}
-.seg{display:flex;background:var(--sec);border-radius:12px;padding:3px;margin:8px 0}
-.seg button{flex:1;border:0;background:none;color:var(--tx);border-radius:10px;padding:8px 4px;font:inherit;font-size:14px;cursor:pointer}
-.seg button.on{background:var(--ac);color:var(--act)}
-a[data-a]{color:var(--ac);text-decoration:underline;cursor:pointer}
-.ref{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--bg);color:var(--ac);border-radius:7px;padding:1px 6px;margin:0 1px;font:600 13.5px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;cursor:pointer;vertical-align:baseline}
-.ref:active{opacity:.75}
+.find{display:flex;gap:10px}.find input{flex:1;min-width:0;border:2px solid var(--line);background:var(--bg);color:var(--tx);border-radius:4px;padding:10px 12px;font:inherit;outline:none}
+.seg{display:flex;gap:6px;margin:10px 0}
+.seg button{flex:1;border:2px solid var(--line);background:var(--surf);color:var(--tx);border-radius:3px;padding:8px 4px;font:700 13px/1.1 "Inter",sans-serif;cursor:pointer;box-shadow:var(--shadow-sm)}
+.seg button.on{background:var(--red);color:#fff}
+
+.ref{display:inline-flex;align-items:center;border:1.5px solid var(--line);background:var(--yellow);color:#111;border-radius:2px;padding:1px 5px;margin:0 1px;font:800 12.5px/1.2 "Inter",sans-serif;cursor:pointer;vertical-align:baseline}
 .head-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
-.head-bar .sub{margin:0}
+.head-bar .sub{margin:0;font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.04em}
 .prog-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
-.prog-bar{height:7px;border-radius:999px;background:var(--line);overflow:hidden}
-.prog-fill{height:100%;background:var(--ok);border-radius:999px;transition:width .25s ease}
+.prog-bar{height:10px;border:2px solid var(--line);background:var(--bg);overflow:hidden}
+.prog-fill{height:100%;background:var(--yellow);transition:width .25s ease}
+
 .stepper{display:flex;gap:6px;margin:12px 0}
-.sp{flex:1;border:1px solid var(--line);background:none;color:var(--hint);border-radius:10px;padding:7px 2px;font:600 13.5px Georgia,serif;cursor:pointer;transition:all .15s}
-.sp.on{background:var(--ac);color:var(--act);border-color:transparent}
-.sp.ans.on{background:var(--ok);color:#fff}
-.step-card{background:var(--sec);border-radius:14px;padding:13px 14px;margin:9px 0;animation:fadeUp .2s ease}
-.step-card.ans-card{border:1px solid var(--ok);background:var(--ok-bg)}
-.step-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-weight:600}
-.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--hint);border:1px solid var(--line)}
-.tag.full{color:var(--ac);border-color:var(--ac)}
-@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:9}
-nav button{flex:1;border:0;background:none;color:var(--hint);padding:8px 0 6px;font:11px -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
-nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-nav button.on{color:var(--ac);font-weight:600}
-#backdrop{position:fixed;inset:0;background:rgba(0,0,0,.48);z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.sp{flex:1;border:2px solid var(--line);background:var(--surf);color:var(--tx);border-radius:3px;padding:8px 2px;font:800 13.5px/1 "Inter",sans-serif;cursor:pointer;box-shadow:var(--shadow-sm)}
+.sp.on{background:var(--blue);color:#fff}
+.sp.ans.on{background:var(--green);color:#fff}
+.step-card{background:var(--surf);border:2px solid var(--line);border-radius:4px;padding:13px 14px;margin:9px 0;box-shadow:var(--shadow);animation:fadeUp .2s cubic-bezier(.2,.8,.2,1)}
+.step-card.ans-card{background:var(--ok-bg);border-color:var(--green)}
+.step-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-weight:800;text-transform:uppercase;font-size:13.5px;letter-spacing:.02em}
+.tag{display:inline-block;font:800 11px/1 "Inter",sans-serif;text-transform:uppercase;padding:4px 7px;border:1.5px solid var(--line);background:var(--surf);color:var(--tx)}
+.tag.full{background:var(--red);color:#fff}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--surf);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:9}
+nav button{flex:1;border:0;border-right:1.5px solid var(--soft);background:none;color:var(--hint);padding:8px 0 6px;font:700 10.5px/1 "Inter",sans-serif;text-transform:uppercase;letter-spacing:.02em;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer}
+nav button:last-child{border-right:0}
+nav button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:square;stroke-linejoin:miter}
+nav button.on{color:#111;background:var(--yellow)}
+
+#backdrop{position:fixed;inset:0;background:rgba(0,0,0,.52);z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
 #backdrop.open{opacity:1;pointer-events:auto}
-#sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;background:var(--bg);border-radius:18px 18px 0 0;max-height:82vh;overflow-y:auto;padding:10px 16px calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .24s cubic-bezier(.2,.8,.2,1);box-shadow:0 -8px 30px rgba(0,0,0,.22)}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;background:var(--bg);border-top:3px solid var(--line);max-height:84vh;overflow-y:auto;padding:10px 16px calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .24s cubic-bezier(.2,.8,.2,1)}
 #sheet.open{transform:none}
-.grab{width:38px;height:4px;border-radius:99px;background:var(--line);margin:0 auto 10px}
+.grab{width:42px;height:4px;background:var(--line);margin:0 auto 10px}
 .sheet-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.xbtn{border:0;background:var(--sec);color:var(--tx);width:32px;height:32px;border-radius:50%;font-size:18px;display:grid;place-items:center;cursor:pointer;flex:none}
+.xbtn{border:2px solid var(--line);background:var(--surf);color:var(--tx);width:32px;height:32px;font-size:18px;font-weight:800;display:grid;place-items:center;cursor:pointer;flex:none;box-shadow:var(--shadow-sm)}
 </style>
 </head>
 <body>
+<div class="b-bar"><i></i><i></i><i></i></div>
 <div id="top">
   <div class="search-wrap">
     <input id="q" type="search" placeholder="Слово из условия или № (1–77)" autocomplete="off">
@@ -155,21 +244,17 @@ const ICONS={
   opora:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5"/></svg>',
   ok:'<svg viewBox="0 0 24 24"><path d="M3 19h18L3 5v14z"/><path d="M7 15h6l-6-5v5z"/></svg>',
   aux:'<svg viewBox="0 0 24 24"><path d="M4 20L20 4"/><path d="M14 4h6v6"/><path d="M4 10V4h6"/><path d="M10 20H4v-6"/></svg>',
-  ai:'<svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="3"/><path d="M9 11h.01M15 11h.01M9.5 15h5M12 6V3"/></svg>',
-  bank:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="13" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/></svg>'
+  ai:'<svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12"/><path d="M9 11h.01M15 11h.01M9.5 15h5M12 6V3"/></svg>',
+  bank:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7"/><rect x="14" y="4" width="7" height="7"/><rect x="3" y="13" width="7" height="7"/><rect x="14" y="13" width="7" height="7"/></svg>'
 };
 const TABS=[['opora','Метод'],['ok','Каталог'],['aux','Построения'],['ai','ИИ'],['bank','Банк']];
 const tabOf=v=>({opora:'opora',ok:'ok',okd:'ok',aux:'aux',auxd:'aux',ai:'ai',bank:'bank',task:'bank'})[v]||'opora';
-
 $('#nav').innerHTML=TABS.map(([id,lbl])=>`<button type="button" data-t="${id}" data-a="tab:${id}">${ICONS[id]}<span>${lbl}</span></button>`).join('');
 
-// --- Solved Progress Storage (localStorage + Telegram CloudStorage) ---
+// --- Solved Progress Storage ---
 const SOLVED_KEY='opora_solved_v1';
 let solved=new Set();
-try{
-  const raw=localStorage.getItem(SOLVED_KEY);
-  if(raw)JSON.parse(raw).forEach(n=>{if(n>=1&&n<=77)solved.add(+n)});
-}catch(e){}
+try{const raw=localStorage.getItem(SOLVED_KEY);if(raw)JSON.parse(raw).forEach(n=>{if(n>=1&&n<=77)solved.add(+n)})}catch(e){}
 function saveSolved(){
   const arr=JSON.stringify([...solved].sort((a,b)=>a-b));
   try{localStorage.setItem(SOLVED_KEY,arr)}catch(e){}
@@ -177,41 +262,28 @@ function saveSolved(){
 }
 try{
   tg&&tg.CloudStorage&&tg.CloudStorage.getItem(SOLVED_KEY,(err,val)=>{
-    if(!err&&val){
-      try{
-        let changed=false;
-        JSON.parse(val).forEach(n=>{if(n>=1&&n<=77&&!solved.has(+n)){solved.add(+n);changed=true}});
-        if(changed){saveSolved();if(V.v==='bank'||V.v==='task')draw()}
-      }catch(e){}
-    }
+    if(!err&&val){try{let ch=false;JSON.parse(val).forEach(n=>{if(n>=1&&n<=77&&!solved.has(+n)){solved.add(+n);ch=true}});if(ch){saveSolved();if(V.v==='bank'||V.v==='task')draw()}}catch(e){}}
   });
 }catch(e){}
 
-// --- External tasks.json lazy loader + cache ---
-const CACHE_KEY='opora_tasks_cache_v1';
+// --- External tasks.json loader (fixed cache precedence) ---
+const CACHE_KEY='opora_tasks_cache_v2';
 let TASKS={...D.ex};
-let tasksLoaded=false;
 try{
   const cached=localStorage.getItem(CACHE_KEY);
-  if(cached){
-    const parsed=JSON.parse(cached);
-    if(parsed&&parsed.tasks){TASKS={...parsed.tasks,...D.ex,...parsed.tasks};tasksLoaded=true}
-  }
+  if(cached){const p=JSON.parse(cached);if(p&&p.tasks)TASKS={...p.tasks,...D.ex}}
 }catch(e){}
-
 function loadTasks(){
   if(loadTasks.pending)return loadTasks.pending;
-  loadTasks.pending=fetch('./tasks.json',{cache:'no-cache'})
+  loadTasks.pending=fetch('./tasks.json?v=2',{cache:'no-cache'})
     .then(r=>r.ok?r.json():null)
     .then(j=>{
       if(j&&j.tasks){
-        TASKS=j.tasks;
-        tasksLoaded=true;
+        TASKS={...j.tasks,...D.ex};
         try{localStorage.setItem(CACHE_KEY,JSON.stringify(j))}catch(e){}
-        if(V.v==='bank'||V.v==='task'||$('#q').value.trim())draw();
+        if(V.v==='bank'||V.v==='task'||$('#q').value.trim())draw(true);
       }
-    })
-    .catch(()=>{});
+    }).catch(()=>{});
   return loadTasks.pending;
 }
 
@@ -224,9 +296,9 @@ function getTask(n){
   return {
     n,group:gIdx,full:false,title:'Задача № '+n,diag:g.diag,oks,cond:'',
     steps:[
-      {k:'О',t:'Определение',b:`Выпишите данные задачи № ${n} (${g.title}) и аккуратно перенесите обозначения на чертёж.`},
+      {k:'О',t:'Определение',b:`Выпишите данные задачи № ${n} (${g.title}) и перенесите обозначения на чертёж.`},
       {k:'П',t:'Поиск опорных задач',b:`Рекомендуемые конфигурации: ${oks.join(', ')}.\nПостроения: ${g.tip}`},
-      {k:'О',t:'Организация решения',b:'Постройте логическую цепочку переходов: данные → свойство ОК / теорема → вывод → искомое.'},
+      {k:'О',t:'Организация решения',b:'Выстройте цепочку переходов: данные → свойство ОК / теорема → вывод → искомое.'},
       {k:'Р',t:'Расчёт и проверка',b:'Выполните вычисления по шагам; сомнительный переход проверьте через вкладку «ИИ».'},
       {k:'А',t:'Анализ и оформление',b:'Проверьте второй случай чертежа и перепроверьте ответ независимым способом.'}
     ],
@@ -237,56 +309,165 @@ function getTask(n){
 // --- Helpers ---
 const esc=s=>{const d=document.createElement('div');d.textContent=String(s);return d.innerHTML};
 function linkify(text){
-  const safe=esc(text);
-  return safe.replace(/\b(ОК-(?:1[0-2]|[1-9])|ДОП-[5-9])\b/g,m=>`<button type="button" class="ref" data-a="sheet:${m}">${m}</button>`);
+  return esc(text).replace(/\b(ОК-(?:1[0-2]|[1-9])|ДОП-[5-9])\b/g,m=>`<button type="button" class="ref" data-a="sheet:${m}">${m}</button>`);
 }
 const blk=(t,x,link=false)=>`<div class="blk"><b>${t}</b><div class="pre">${link?linkify(x):x}</div></div>`;
-const row=(a,b,t,s)=>`<button type="button" class="row-btn" data-a="${a}"><span class="badge">${b}</span><span><b>${t}</b><br><span class="sub">${s}</span></span></button>`;
+const row=(a,b,t,s,cls='')=>`<button type="button" class="row-btn" data-a="${a}"><span class="badge ${cls}">${b}</span><span><b>${t}</b><br><span class="sub">${s}</span></span></button>`;
 const pn=(prev,next)=>`<div class="row">${prev?`<button type="button" class="btn ghost" data-a="${prev}">← Назад</button>`:''}${next?`<button type="button" class="btn ghost" data-a="${next}">Дальше →</button>`:''}</div>`;
 
+// --- Interactive Bauhaus Theorem Labs (OK-10, OK-11, OK-12) ---
+let lab10_ratio=1.6, lab11_b=5, lab12_t=8;
+
+function renderLab10(r){
+  // a = 1, b = r, alpha = 60 deg
+  const a=1, b=r, ang=Math.PI/3;
+  const sc=135;
+  const Ax=120, Ay=330;
+  const Dx=Ax+b*sc, Dy=Ay;
+  const Bx=Ax+a*sc*Math.cos(ang), By=Ay-a*sc*Math.sin(ang);
+  const Cx=Dx+a*sc*Math.cos(ang), Cy=Dy-a*sc*Math.sin(ang);
+  // Bisectors of A(30 deg) and B(-60 deg from horiz? wait: AB is 60 deg, BC is 0 deg => angle B = 120 deg, bisector is -60 deg)
+  // Exact K, L, M, N coordinates:
+  // Midpoints E, F on AB, CD
+  const Ex=(Ax+Bx)/2, Ey=(Ay+By)/2, Fx=(Dx+Cx)/2, Fy=(Dy+Cy)/2;
+  // K is at distance a/2 from E along EF (direction +x)
+  const Kx=Ex+(a/2)*sc, Ky=Ey;
+  const Mx=Fx-(a/2)*sc, My=Fy;
+  // Angle of bisector A is 30 deg (above +x) -> unit vector (cos30, -sin30)
+  // KN has length |b-a|*cos30, direction from K towards N:
+  const d=(b-a)*sc;
+  const c30=Math.cos(Math.PI/6), s30=Math.sin(Math.PI/6);
+  // Vector KM = (d, 0). In rect KLMN, N is above KM, L is below KM
+  const Nx=Kx+d*c30*c30, Ny=Ky-d*c30*s30;
+  const Lx=Kx+d*s30*s30, Ly=Ky+d*s30*c30;
+  const inside=b<=2.001;
+  const area=(0.5*(b-a)*(b-a)*Math.sin(ang)).toFixed(2);
+  const diag=Math.abs(b-a).toFixed(2);
+  const svg=`<svg viewBox="0 0 720 420" role="img">
+    <polygon points="${Ax},${Ay} ${Bx},${By} ${Cx},${Cy} ${Dx},${Dy}" fill="#1B4FD8" fill-opacity="0.08" stroke="#111" stroke-width="3"/>
+    <line x1="${Ex}" y1="${Ey}" x2="${Fx}" y2="${Fy}" stroke="#15803D" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <polygon points="${Kx},${Ky} ${Nx},${Ny} ${Mx},${My} ${Lx},${Ly}" fill="${inside?'#F2B705':'#D92B2B'}" fill-opacity="0.34" stroke="${inside?'#111':'#D92B2B'}" stroke-width="3"/>
+    <line x1="${Ax}" y1="${Ay}" x2="${Nx}" y2="${Ny}" stroke="#1B4FD8" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="${Bx}" y1="${By}" x2="${Lx}" y2="${Ly}" stroke="#1B4FD8" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="${Cx}" y1="${Cy}" x2="${Lx}" y2="${Ly}" stroke="#1B4FD8" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="${Dx}" y1="${Dy}" x2="${Nx}" y2="${Ny}" stroke="#1B4FD8" stroke-width="2" stroke-dasharray="6 5"/>
+    ${[[Ax,Ay,'A',-18,22],[Bx,By,'B',-16,-10],[Cx,Cy,'C',10,-10],[Dx,Dy,'D',10,22],[Kx,Ky,'K',-18,-6],[Mx,My,'M',10,-6],[Nx,Ny,'N',-4,-12],[Lx,Ly,'L',-4,24]].map(([x,y,t,dx,dy])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#111"/><text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" font-size="20" font-weight="800" fill="${(t==='N'||t==='L')&&!inside?'#D92B2B':'#111'}" font-family="Inter,sans-serif">${t}</text>`).join('')}
+  </svg>`;
+  return `<div class="lab">
+    <div class="lab-head"><span class="lab-title">Лаборатория Теоремы 5 (b / a)</span><span class="lab-pill ${inside?'ok':'warn'}">${inside?'Внутри (b ≤ 2a)':'Вышел наружу (b > 2a)!'}</span></div>
+    <div class="paper" style="margin:6px 0">${svg}</div>
+    <div class="sub">Отношение сторон <b>b / a = ${r.toFixed(2)}</b> (при a = 1, α = 60°)</div>
+    <input id="sl10" type="range" min="1.10" max="2.90" step="0.05" value="${r}">
+    <div class="lab-stats">
+      <div class="stat"><small>Диагональ KM = |b − a|</small><b>${diag} · a</b></div>
+      <div class="stat"><small>Площадь KLMN</small><b>${area} · a²</b></div>
+    </div>
+  </div>`;
+}
+
+function renderLab11(bVal){
+  // Fixed d1=8, d2=15, a+b=17 => right triangle ACE (8,15,17), S = 60, h = 120/17 ≈ 7.06
+  const s=17, b=bVal, a=s-b;
+  const sc=30;
+  const Ax=95, Ay=340;
+  const Ex=Ax+s*sc, Ey=Ay;
+  // C is at x = Ax + (8^2/17)*sc, y = Ay - (120/17)*sc
+  const Cx=Ax+(64/17)*sc, Cy=Ay-(120/17)*sc;
+  const Dx=Ax+a*sc, Dy=Ay;
+  const Bx=Cx-b*sc, By=Cy;
+  const svg=`<svg viewBox="0 0 720 400" role="img">
+    <polygon points="${Ax},${Ay} ${Cx},${Cy} ${Ex},${Ey}" fill="#F2B705" fill-opacity="0.18"/>
+    <polygon points="${Ax},${Ay} ${Bx},${By} ${Cx},${Cy} ${Dx},${Dy}" fill="#1B4FD8" fill-opacity="0.12" stroke="#111" stroke-width="3"/>
+    <line x1="${Dx}" y1="${Dy}" x2="${Ex}" y2="${Ey}" stroke="#111" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <line x1="${Ax}" y1="${Ay}" x2="${Cx}" y2="${Cy}" stroke="#1B4FD8" stroke-width="3.2"/>
+    <line x1="${Bx}" y1="${By}" x2="${Dx}" y2="${Dy}" stroke="#111" stroke-width="2.2" stroke-dasharray="7 6"/>
+    <line x1="${Cx}" y1="${Cy}" x2="${Ex}" y2="${Ey}" stroke="#D92B2B" stroke-width="3.2"/>
+    ${[[Ax,Ay,'A',-18,22],[Bx,By,'B',-16,-10],[Cx,Cy,'C',0,-12],[Dx,Dy,'D',-6,24],[Ex,Ey,'E',10,22]].map(([x,y,t,dx,dy])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#111"/><text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" font-size="20" font-weight="800" fill="#111" font-family="Inter,sans-serif">${t}</text>`).join('')}
+  </svg>`;
+  return `<div class="lab">
+    <div class="lab-head"><span class="lab-title">Лаборатория Теоремы 2 (Семейство трапеций)</span><span class="lab-pill ok">S = 60 = const</span></div>
+    <div class="paper" style="margin:6px 0">${svg}</div>
+    <div class="sub">Верхнее основание <b>b = ${b.toFixed(1)}</b>, нижнее <b>a = ${a.toFixed(1)}</b> (d₁=8, d₂=15)</div>
+    <input id="sl11" type="range" min="1.5" max="7.5" step="0.5" value="${b}">
+    <div class="lab-stats">
+      <div class="stat"><small>Сумма оснований a + b</small><b>17.0</b></div>
+      <div class="stat"><small>Площадь S(ABCD) = S(△ACE)</small><b>60.0 (не меняется)</b></div>
+    </div>
+  </div>`;
+}
+
+function renderLab12(tVal){
+  // a = 16, b = 4. r^2 = b * t * (a - t) / a = 4 * t * (16 - t) / 16 = t*(16-t)/4
+  const a=16, b=4, t=tVal;
+  const r=Math.sqrt(b*t*(a-t)/a);
+  const h=2*r;
+  const bk=b*(a-t)/a;
+  const sc=30;
+  const Tx=360, Ty=345;
+  const Ax=Tx-t*sc, Ay=Ty;
+  const Dx=Tx+(a-t)*sc, Dy=Ty;
+  const Ox=Tx, Oy=Ty-r*sc;
+  const Bx=Tx-bk*sc, By=Ty-h*sc;
+  const Cx=Tx+(b-bk)*sc, Cy=Ty-h*sc;
+  const isIso=Math.abs(t-8)<0.25;
+  const isRight=Math.abs(t-3.2)<0.25;
+  const badge=isIso?'Равнобедренная (h = max = 8)':isRight?'Прямоугольная (h = 6.4)':'Произвольная описанная';
+  const svg=`<svg viewBox="0 0 720 400" role="img">
+    <polygon points="${Ax},${Ay} ${Bx},${By} ${Cx},${Cy} ${Dx},${Dy}" fill="#1B4FD8" fill-opacity="0.10" stroke="#111" stroke-width="3"/>
+    <circle cx="${Ox}" cy="${Oy}" r="${(r*sc).toFixed(1)}" fill="#F2B705" fill-opacity="0.18" stroke="#1B4FD8" stroke-width="2.8"/>
+    <line x1="${Ox}" y1="${Oy}" x2="${Ax}" y2="${Ay}" stroke="#D92B2B" stroke-width="2.2" stroke-dasharray="7 5"/>
+    <line x1="${Ox}" y1="${Oy}" x2="${Bx}" y2="${By}" stroke="#D92B2B" stroke-width="2.2" stroke-dasharray="7 5"/>
+    <line x1="${Tx}" y1="${Ty}" x2="${Tx}" y2="${(Ty-h*sc).toFixed(1)}" stroke="#15803D" stroke-width="2.6" stroke-dasharray="6 5"/>
+    ${[[Ax,Ay,'A',-18,22],[Bx,By,'B',-16,-10],[Cx,Cy,'C',10,-10],[Dx,Dy,'D',10,22],[Ox,Oy,'O',10,6]].map(([x,y,lb,dx,dy])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#111"/><text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" font-size="20" font-weight="800" fill="#111" font-family="Inter,sans-serif">${lb}</text>`).join('')}
+  </svg>`;
+  return `<div class="lab">
+    <div class="lab-head"><span class="lab-title">Лаборатория Теоремы 4 (Оценка высоты)</span><span class="lab-pill ${isIso?'ok':''}">${badge}</span></div>
+    <div class="paper" style="margin:6px 0">${svg}</div>
+    <div class="sub">Отрезок <b>AK = t = ${t.toFixed(1)}</b> (при a = 16, b = 4)</div>
+    <input id="sl12" type="range" min="3.2" max="12.8" step="0.4" value="${t}">
+    <div class="lab-stats">
+      <div class="stat"><small>Высота h = 2r</small><b>${h.toFixed(2)} (макс. 8.00)</b></div>
+      <div class="stat"><small>Радиус r</small><b>${r.toFixed(2)}</b></div>
+    </div>
+  </div>`;
+}
+
 // --- App State ---
-let V={v:'opora'},H=[],cat='all',ext=false,stepN=0;
-let bankOk='all',hideDone=false,onlyFull=false;
-let sheetOpen=false;
+let V={v:'opora'},H=[],cat='all',ext=false,stepN=0,xray=false;
+let bankOk='all',hideDone=false,onlyFull=false,sheetOpen=false;
 
 // --- Bottom Sheet ---
 function openSheet(code){
   let html='';
   if(OKm[code]){
     const o=OKm[code];
-    html=`<div class="grab"></div><div class="sheet-top"><div><p class="sub" style="margin:0">${o.code}</p><h2 style="margin:4px 0 6px">${o.name}</h2></div><button type="button" class="xbtn" data-a="closeSheet" aria-label="Закрыть">×</button></div>`
+    html=`<div class="grab"></div><div class="sheet-top"><div><p class="sub" style="margin:0;font-weight:800">${o.code}</p><h2 style="margin:4px 0 6px">${o.name}</h2></div><button type="button" class="xbtn" data-a="closeSheet" aria-label="Закрыть">×</button></div>`
       +`<div class="paper">${D.svg[o.code]}</div>`
       +blk('Признак узнавания',o.sign)+blk('Результат',o.result)+blk('Обоснование',o.justification)
       +`<div class="row"><button type="button" class="btn ghost" data-a="closeSheet">Закрыть</button><button type="button" class="btn" data-a="sheetGoOk:${o.code}">Открыть карточку</button></div>`;
   }else if(AUXm[code]){
     const a=AUXm[code];
-    html=`<div class="grab"></div><div class="sheet-top"><div><p class="sub" style="margin:0">${code} · Ситуация ${a.idx}</p><h2 style="margin:4px 0 6px">${a.short_label}</h2></div><button type="button" class="xbtn" data-a="closeSheet" aria-label="Закрыть">×</button></div>`
+    html=`<div class="grab"></div><div class="sheet-top"><div><p class="sub" style="margin:0;font-weight:800">${code} · Ситуация ${a.idx}</p><h2 style="margin:4px 0 6px">${a.short_label}</h2></div><button type="button" class="xbtn" data-a="closeSheet" aria-label="Закрыть">×</button></div>`
       +`<div class="paper">${D.svg[a.diagram_code]}</div>`
       +blk('Признак',a.sign)+blk('Построение',a.construction)+blk('Что получится',a.resulting_ok)
       +`<div class="row"><button type="button" class="btn ghost" data-a="closeSheet">Закрыть</button><button type="button" class="btn" data-a="sheetGoAux:${a.idx}">Открыть полностью</button></div>`;
   }else return;
-  SH.innerHTML=html;
-  SH.scrollTop=0;
-  SH.classList.add('open');
-  BD.classList.add('open');
-  document.body.classList.add('lock');
-  sheetOpen=true;
-  bb(true);
-  hap();
+  SH.innerHTML=html;SH.scrollTop=0;SH.classList.add('open');BD.classList.add('open');
+  document.body.classList.add('lock');sheetOpen=true;bb(true);hap();
 }
 function closeSheet(){
   if(!sheetOpen)return;
-  SH.classList.remove('open');
-  BD.classList.remove('open');
-  document.body.classList.remove('lock');
-  sheetOpen=false;
+  SH.classList.remove('open');BD.classList.remove('open');
+  document.body.classList.remove('lock');sheetOpen=false;
   bb(H.length>0||!!$('#q').value.trim());
 }
 
+const STAGE_CLS=['','red','yel','','ok'];
+
 // --- Views ---
 const VIEWS={
-opora:()=>`<h1>Метод «ОПОРА»</h1><p class="sub">Определение → Поиск → Организация → Расчёт → Анализ. Задание 20 ЕГЭ ПМР, геометрия.</p>`
-  +D.stages.map((s,i)=>`<details ${i?'':'open'}><summary><span class="badge">${s.letter}</span><span>${s.title.replace(/^(Этап \d)\. . — /,'$1: ')}</span></summary><div class="in">${blk('Что делаю',s.action,true)}${blk('Контрольный вопрос',s.question)}${blk('Совет',s.tip,true)}</div></details>`).join('')
+opora:()=>`<h1>Метод «ОПОРА»</h1><p class="sub">Определение → Поиск → Организация → Расчёт → Анализ. Задание 20 ЕГЭ ПМР.</p>`
+  +D.stages.map((s,i)=>`<details ${i?'':'open'}><summary><span class="badge ${STAGE_CLS[i]}">${s.letter}</span><span>${s.title.replace(/^(Этап \d)\. . — /,'$1: ')}</span></summary><div class="in">${blk('Что делаю',s.action,true)}${blk('Контрольный вопрос',s.question)}${blk('Совет',s.tip,true)}</div></details>`).join('')
   +`<div class="card sub">Не знаете, с чего начать? Введите в поиск слово из условия («медиана», «касательная», «биссектриса») или номер задачи от 1 до 77.</div>`,
 
 ok:()=>{
@@ -302,32 +483,40 @@ okd:()=>{
   if(i<0){L=D.ok;i=L.indexOf(o)}
   const is10=o.code==='ОК-10';
   const seg=is10?`<div class="seg"><button type="button" class="${ext?'':'on'}" data-a="ext:0">Внутренние биссектрисы</button><button type="button" class="${ext?'on':''}" data-a="ext:1">Внешние биссектрисы</button></div>`:'';
-  return `<p class="sub">${o.code}</p><h1>${o.name}</h1><div class="paper">${D.svg[is10&&ext?'ОК-10-ВНЕШ':o.code]}</div>${seg}`
+  const lab=o.code==='ОК-10'?`<div id="lab-box">${renderLab10(lab10_ratio)}</div>`
+    :o.code==='ОК-11'?`<div id="lab-box">${renderLab11(lab11_b)}</div>`
+    :o.code==='ОК-12'?`<div id="lab-box">${renderLab12(lab12_t)}</div>`:'';
+  return `<p class="sub" style="font-weight:800">${o.code}</p><h1>${o.name}</h1>`
+    +`<div class="paper ${xray?'xray-base':''}">${D.svg[is10&&ext?'ОК-10-ВНЕШ':o.code]}</div>`
+    +`<div class="xray-bar"><span class="sub">${xray?'Режим: только условие':'Режим: скрытая ОК видна'}</span><button type="button" class="xray-btn ${xray?'on':''}" data-a="toggleXray">${xray?'Показать ОК':'Рентген: как в условии'}</button></div>`
+    +seg+lab
     +blk('Признак узнавания',o.sign)+blk('Результат',o.result)+blk('Обоснование для чистовика',o.justification,true)+blk('Комментарий',o.details,true)
-    +`<div class="row"><button type="button" class="btn ghost" data-a="bankByOk:${o.code}">Задачи банка с ${o.code}</button></div>`
+    +`<div class="row"><button type="button" class="btn yel" data-a="bankByOk:${o.code}">Задачи банка с ${o.code}</button></div>`
     +pn(i>0?'rok:'+L[i-1].code:'',i<L.length-1?'rok:'+L[i+1].code:'');
 },
 
 aux:()=>`<h1>Дополнительные построения</h1><p class="sub">Выберите ситуацию, которая видна в условии.</p>`
-  +D.aux.map(a=>row('auxd:'+a.idx,a.idx,a.short_label,a.sign)).join(''),
+  +D.aux.map(a=>row('auxd:'+a.idx,a.idx,a.short_label,a.sign,a.idx%3===1?'red':a.idx%3===2?'yel':'')).join(''),
 
 auxd:()=>{
   const a=D.aux[V.i-1];
-  return `<p class="sub">Ситуация ${a.idx} из ${D.aux.length}</p><h1>${a.short_label}</h1><div class="paper">${D.svg[a.diagram_code]}</div>`
+  return `<p class="sub" style="font-weight:800">Ситуация ${a.idx} из ${D.aux.length}</p><h1>${a.short_label}</h1>`
+    +`<div class="paper ${xray?'xray-base':''}">${D.svg[a.diagram_code]}</div>`
+    +`<div class="xray-bar"><span class="sub">${xray?'До построения':'После построения'}</span><button type="button" class="xray-btn ${xray?'on':''}" data-a="toggleXray">${xray?'Показать построение':'Скрыть построение'}</button></div>`
     +blk('Признак в условии',a.sign)+blk('Построение',a.construction)+blk('Что получится',a.resulting_ok,true)+blk('Где применяется',a.where_used)
     +`<div class="row"><button type="button" class="btn" data-a="okd:${a.related_ok}">Открыть ${a.related_ok}</button></div>`
     +pn(a.idx>1?'raux:'+(a.idx-1):'',a.idx<D.aux.length?'raux:'+(a.idx+1):'');
 },
 
 ai:()=>`<h1>Работа с ИИ</h1><h2>4 правила</h2>`+D.rules.map((r,i)=>`<div class="card"><b>${i+1}.</b> ${r}</div>`).join('')
-  +`<h2>Шаблон запроса</h2><div class="card"><div class="pre">${D.tmpl}</div><div class="row"><button type="button" class="btn" id="cp" data-a="cp">Скопировать шаблон</button></div></div>`
-  +`<h2>Коды недочётов</h2>`+D.codes.map(c=>`<div class="row-btn" style="cursor:default"><span class="badge">${c[0]}</span><span>${c[1]}</span></div>`).join('')
-  +`<h2>5 контрпримеров</h2>`+D.counter.map(c=>`<details><summary><span class="badge">${c.idx}</span><span>${c.statement}</span></summary><div class="in">${blk('Тип ошибки',c.error_code)}${blk('Когда верно',c.when_true,true)}${blk('Контрпример',c.counterexample)}</div></details>`).join(''),
+  +`<h2>Шаблон запроса</h2><div class="card"><div class="pre">${D.tmpl}</div><div class="row"><button type="button" class="btn yel" id="cp" data-a="cp">Скопировать шаблон</button></div></div>`
+  +`<h2>Коды недочётов</h2>`+D.codes.map((c,i)=>`<div class="row-btn" style="cursor:default"><span class="badge ${['red','yel','','red'][i]}">${c[0]}</span><span>${c[1]}</span></div>`).join('')
+  +`<h2>5 контрпримеров</h2>`+D.counter.map(c=>`<details><summary><span class="badge red">${c.idx}</span><span>${c.statement}</span></summary><div class="in">${blk('Тип ошибки',c.error_code)}${blk('Когда верно',c.when_true,true)}${blk('Контрпример',c.counterexample)}</div></details>`).join(''),
 
 bank:()=>{
   const doneCnt=solved.size,pct=Math.round(doneCnt/77*100);
   const fullNums=Object.values(TASKS).filter(t=>t.full).map(t=>t.n).sort((a,b)=>a-b);
-  const groupsHtml=D.bank.map((g,gIdx)=>{
+  const groupsHtml=D.bank.map(g=>{
     const nums=g.nums.filter(n=>{
       const t=getTask(n);
       if(hideDone&&solved.has(n))return false;
@@ -336,19 +525,18 @@ bank:()=>{
       return true;
     });
     if(!nums.length)return '';
-    return `<div class="card"><b>${g.title}</b><div class="sub" style="margin-top:3px">Основные ОК: ${g.oks.split(', ').map(c=>`<button type="button" class="ref" data-a="sheet:${c}">${c}</button>`).join(' ')}</div>`
+    return `<div class="card"><b>${g.title}</b><div class="sub" style="margin-top:4px">Основные ОК: ${g.oks.split(', ').map(c=>`<button type="button" class="ref" data-a="sheet:${c}">${c}</button>`).join(' ')}</div>`
       +`<div class="nums">${nums.map(n=>{
         const cls=['num',solved.has(n)?'done':'',getTask(n).full?'has-full':''].filter(Boolean).join(' ');
         return `<button type="button" class="${cls}" data-a="task:${n}">${n}</button>`;
       }).join('')}</div></div>`;
   }).join('');
-
   return `<h1>Банк ГУ «ЦЭКО»</h1>`
-    +`<div class="card"><div class="prog-wrap"><b>Прогресс: ${doneCnt} из 77</b><span class="sub">${pct}%</span></div><div class="prog-bar"><div class="prog-fill" style="width:${pct}%"></div></div></div>`
+    +`<div class="card"><div class="prog-wrap"><b>Прогресс: ${doneCnt} из 77</b><span class="sub"><b>${pct}%</b></span></div><div class="prog-bar"><div class="prog-fill" style="width:${pct}%"></div></div></div>`
     +`<div class="card"><form id="find-form" class="find"><input id="num" type="number" inputmode="numeric" min="1" max="77" placeholder="Номер задачи, 1–77"><button type="submit" class="btn">Найти</button></form></div>`
     +`<div class="chips">`
       +`<button type="button" class="chip ${hideDone?'on':''}" data-a="toggleHideDone">${hideDone?'✓ Скрыты решённые':'Скрыть решённые'}</button>`
-      +`<button type="button" class="chip ${onlyFull?'on':''}" data-a="toggleOnlyFull">С полным разбором (${fullNums.length})</button>`
+      +`<button type="button" class="chip ${onlyFull?'on':''}" data-a="toggleOnlyFull">Полный разбор (${fullNums.length})</button>`
     +`</div>`
     +`<div class="chips">`
       +`<button type="button" class="chip ${bankOk==='all'?'on':''}" data-a="bankOk:all">Все ОК</button>`
@@ -361,14 +549,15 @@ task:()=>{
   const n=V.n,t=getTask(n),isDone=solved.has(n);
   const totalSteps=t.steps.length+(t.ans?1:0);
   const g=D.bank[t.group>=0?t.group:0];
+  const stepCls=stepN<=1?'step-'+stepN:stepN===2?'step-2':'';
 
   const pills=t.steps.map((s,i)=>`<button type="button" class="sp ${i<stepN?'on':''}" data-a="stepTo:${i+1}" title="${s.t}">${s.k}</button>`).join('')
     +(t.ans?`<button type="button" class="sp ans ${stepN>=totalSteps?'on':''}" data-a="stepTo:${totalSteps}" title="Ответ">✓</button>`:'');
 
-  const revealed=t.steps.slice(0,Math.min(stepN,t.steps.length)).map(s=>
-    `<div class="step-card"><div class="step-head"><span class="badge">${s.k}</span><span>${s.t}</span></div><div class="pre">${linkify(s.b)}</div></div>`
+  const revealed=t.steps.slice(0,Math.min(stepN,t.steps.length)).map((s,i)=>
+    `<div class="step-card"><div class="step-head"><span class="badge ${STAGE_CLS[i]}">${s.k}</span><span>${s.t}</span></div><div class="pre">${linkify(s.b)}</div></div>`
   ).join('')
-  +(t.ans&&stepN>=totalSteps?`<div class="step-card ans-card"><div class="step-head"><span class="badge ok">✓</span><span>Ответ</span></div><div class="pre" style="font-weight:600;font-size:17px">${esc(t.ans)}</div></div>`:'');
+  +(t.ans&&stepN>=totalSteps?`<div class="step-card ans-card"><div class="step-head"><span class="badge ok">✓</span><span>Ответ</span></div><div class="pre" style="font-weight:800;font-size:18px">${esc(t.ans)}</div></div>`:'');
 
   let nextBtn='';
   if(stepN<totalSteps){
@@ -385,12 +574,13 @@ task:()=>{
 
   return `<div class="head-bar"><span class="sub">Банк ГУ «ЦЭКО» · № ${n}</span><span class="tag ${t.full?'full':''}">${t.full?'Полный разбор':'Пошаговый план'}</span></div>`
     +`<h1>${t.title}</h1>`
-    +`<div class="paper">${D.svg[t.diag]||D.svg['ОК-1']}</div>`
+    +`<div class="paper ${stepCls}">${D.svg[t.diag]||D.svg['ОК-1']}</div>`
+    +`<div class="sub" style="margin-top:-4px;margin-bottom:8px">${stepN<=1?'Чертёж до построения — откройте шаг «П», чтобы проявить конструкцию.':'Построение проявлено на чертеже.'}</div>`
     +condBlock
     +`<div class="row"><button type="button" class="btn ${isDone?'ok':'ghost'}" data-a="toggleDone:${n}">${isDone?'Решено ✓':'Отметить решённой'}</button></div>`
     +`<h2>Пошаговое решение (${stepN} из ${totalSteps})</h2>`
     +`<div class="stepper">${pills}</div>`
-    +(revealed||`<div class="card sub">Сначала попробуйте наметить план самостоятельно. Когда будете готовы — открывайте этапы метода «ОПОРА» по одному.</div>`)
+    +(revealed||`<div class="card sub">Сначала попробуйте наметить план самостоятельно. Открывайте этапы О → П → О → Р → А по одному.</div>`)
     +nextBtn
     +pn(n>1?'rtask:'+(n-1):'',n<77?'rtask:'+(n+1):'');
 }
@@ -402,35 +592,31 @@ function SR(q){
   const num=/^\d+$/.test(low)?+low:0;
   if(num>=1&&num<=77){
     const t=getTask(num);
-    out+=row('task:'+num,'№'+num,t.title,t.cond?t.cond.slice(0,90)+'…':'Пошаговый план и опорные конфигурации');
+    out+=row('task:'+num,'№'+num,t.title,t.cond?t.cond.slice(0,90)+'…':'Пошаговый план и опорные конфигурации','yel');
   }
   const m=low.replace(/ok/g,'ок').replace(/\s+/g,'-').toUpperCase();
   const mm=/^ОК-?(\d+)$/.exec(m),code=mm?'ОК-'+mm[1]:null;
   let oks=D.ok.filter(o=>o.keywords.some(k=>low.includes(k))||[o.name,o.sign,o.result].some(t=>t.toLowerCase().includes(low)));
   if(code&&OKm[code])oks=[OKm[code],...oks.filter(o=>o.code!==code)];
-
   const aux=D.aux.filter(a=>[a.short_label,a.sign,a.construction].some(t=>t.toLowerCase().includes(low)));
 
-  // Search across all 77 tasks in TASKS (conditions & steps)
   let foundTasks=[];
   if(low.length>=3&&!num){
-    foundTasks=Object.values(TASKS).filter(t=>{
-      if(t.cond&&t.cond.toLowerCase().includes(low))return true;
-      if(t.full&&t.steps.some(s=>s.b.toLowerCase().includes(low)))return true;
-      return false;
-    }).sort((a,b)=>a.n-b.n);
+    foundTasks=Object.values(TASKS).filter(t=>(t.cond&&t.cond.toLowerCase().includes(low))||(t.full&&t.steps.some(s=>s.b.toLowerCase().includes(low)))).sort((a,b)=>a.n-b.n);
   }
-
-  if(foundTasks.length){
-    out+='<h2>Задачи банка ЦЭКО</h2>'+foundTasks.slice(0,8).map(t=>row('task:'+t.n,'№'+t.n,t.title,(t.cond||'').slice(0,95)+'…')).join('');
-  }
-  if(oks.length){
-    out+='<h2>Опорные конфигурации</h2>'+oks.slice(0,6).map(o=>row('okd:'+o.code,o.code.replace('ОК-',''),o.code+'. '+o.short_title,o.sign)).join('');
-  }
-  if(aux.length){
-    out+='<h2>Дополнительные построения</h2>'+aux.slice(0,4).map(a=>row('auxd:'+a.idx,a.idx,a.short_label,a.construction)).join('');
-  }
+  if(foundTasks.length)out+='<h2>Задачи банка ЦЭКО</h2>'+foundTasks.slice(0,8).map(t=>row('task:'+t.n,'№'+t.n,t.title,(t.cond||'').slice(0,95)+'…','yel')).join('');
+  if(oks.length)out+='<h2>Опорные конфигурации</h2>'+oks.slice(0,6).map(o=>row('okd:'+o.code,o.code.replace('ОК-',''),o.code+'. '+o.short_title,o.sign)).join('');
+  if(aux.length)out+='<h2>Дополнительные построения</h2>'+aux.slice(0,4).map(a=>row('auxd:'+a.idx,a.idx,a.short_label,a.construction,'red')).join('');
   return `<h1>Поиск: «${esc(q)}»</h1>`+(out||`<div class="card">Ничего не найдено. Попробуйте слово из условия (медиана, касательная, биссектриса, трапеция, высота) или номер задачи от 1 до 77.</div>`);
+}
+
+function bindLabs(){
+  const s10=$('#sl10');
+  if(s10)s10.addEventListener('input',e=>{lab10_ratio=+e.target.value;$('#lab-box').innerHTML=renderLab10(lab10_ratio);bindLabs()});
+  const s11=$('#sl11');
+  if(s11)s11.addEventListener('input',e=>{lab11_b=+e.target.value;$('#lab-box').innerHTML=renderLab11(lab11_b);bindLabs()});
+  const s12=$('#sl12');
+  if(s12)s12.addEventListener('input',e=>{lab12_t=+e.target.value;$('#lab-box').innerHTML=renderLab12(lab12_t);bindLabs()});
 }
 
 function draw(keepScroll=false){
@@ -441,15 +627,16 @@ function draw(keepScroll=false){
   bb(sheetOpen||H.length>0||!!$('#q').value.trim());
   const f=$('#find-form');
   if(f)f.addEventListener('submit',e=>{e.preventDefault();ACT.find()});
+  bindLabs();
 }
 function bb(on){try{on?tg.BackButton.show():tg.BackButton.hide()}catch(e){}}
-function go(v,p){H.push(V);V={v,...p};if(v==='task')stepN=0;clearSearch(false);draw()}
-function rep(v,p){V={v,...p};if(v==='task')stepN=0;draw()}
+function go(v,p){H.push(V);V={v,...p};if(v==='task')stepN=0;xray=false;clearSearch(false);draw()}
+function rep(v,p){V={v,...p};if(v==='task')stepN=0;xray=false;draw()}
 function clearSearch(redraw=true){$('#q').value='';$('#q-clear').classList.remove('show');if(redraw)draw()}
 function back(){
   if(sheetOpen){closeSheet();return}
   if($('#q').value){clearSearch(true);return}
-  if(H.length){V=H.pop();if(V.v==='task')stepN=0;draw()}
+  if(H.length){V=H.pop();if(V.v==='task')stepN=0;xray=false;draw()}
 }
 try{tg.BackButton.onClick(back)}catch(e){}
 
@@ -470,7 +657,7 @@ function copyTpl(){
 }
 
 const ACT={
-  tab:x=>{closeSheet();H=[];V={v:x};if(x==='bank')loadTasks();clearSearch(false);hap();draw()},
+  tab:x=>{closeSheet();H=[];V={v:x};xray=false;if(x==='bank')loadTasks();clearSearch(false);hap();draw()},
   okd:x=>{ext=false;go('okd',{code:x})},
   rok:x=>{ext=false;rep('okd',{code:x})},
   auxd:x=>go('auxd',{i:+x}),
@@ -479,6 +666,7 @@ const ACT={
   rtask:x=>{loadTasks();rep('task',{n:+x})},
   cat:x=>{cat=x;hap();draw()},
   ext:x=>{ext=x==='1';hap();draw(true)},
+  toggleXray:()=>{xray=!xray;hap();draw(true)},
   cp:copyTpl,
   sheet:x=>openSheet(x),
   closeSheet:()=>closeSheet(),
@@ -510,9 +698,19 @@ document.addEventListener('click',e=>{
   ACT[a]&&ACT[a](x);
 });
 
+// --- Deeplinks (startapp=task_24 / ok_10 / aux_1 / bank / ai) ---
+(function handleDeeplink(){
+  const sp=(tg&&tg.initDataUnsafe&&tg.initDataUnsafe.start_param)||new URLSearchParams(location.search).get('startapp')||'';
+  if(!sp)return;
+  let m;
+  if((m=/^task_(\d+)$/i.exec(sp))&&+m[1]>=1&&+m[1]<=77){loadTasks();V={v:'task',n:+m[1]}}
+  else if((m=/^ok_(\d+)$/i.exec(sp))&&OKm['ОК-'+m[1]]){V={v:'okd',code:'ОК-'+m[1]}}
+  else if((m=/^aux_(\d+)$/i.exec(sp))&&+m[1]>=1&&+m[1]<=D.aux.length){V={v:'auxd',i:+m[1]}}
+  else if(['opora','ok','aux','ai','bank'].includes(sp)){V={v:sp}}
+})();
+
 draw();
-// Preload tasks.json quietly after initial render
-setTimeout(loadTasks,300);
+setTimeout(loadTasks,250);
 </script>
 </body>
 </html>

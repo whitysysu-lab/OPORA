@@ -81,11 +81,11 @@ async def handle_health(_: web.Request) -> web.Response:
 
 
 async def handle_index(_: web.Request) -> web.FileResponse:
-    return web.FileResponse(BASE_DIR / "index.html")
+    return web.FileResponse(BASE_DIR / "index.html", headers={"Cache-Control": "no-cache, no-store, must-revalidate"})
 
 
 async def handle_tasks(_: web.Request) -> web.FileResponse:
-    return web.FileResponse(BASE_DIR / "tasks.json")
+    return web.FileResponse(BASE_DIR / "tasks.json", headers={"Cache-Control": "no-cache, no-store, must-revalidate"})
 
 
 async def start_web_server() -> web.AppRunner:
